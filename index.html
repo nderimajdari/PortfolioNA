@@ -113,18 +113,18 @@ figcaption{margin-top:14px;font-size:18px;line-height:1.35}figcaption b{display:
 .pics{padding-top:0;margin-top:-1px}.pics .prow button{box-shadow:none;background:none;border-radius:6px}.pics .prow:first-child{margin-top:0}
 
 /* Libri */
-.libri{min-height:135vh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:60px 7vw;align-items:center}
+.libri{overflow-x:clip;min-height:135vh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:60px 7vw;align-items:center}
 .stand{perspective:1900px;justify-self:center;width:min(100%,430px)}
 .bk{position:relative;display:block;width:100%;aspect-ratio:2/3;transform-style:preserve-3d;transform:rotateY(var(--ry,-26deg)) rotateX(var(--rx,4deg));transition:transform .8s var(--ease)}
 .bk>*{position:absolute;inset:0;backface-visibility:hidden}
 .bk .cov{transform-origin:0 50%;transition:transform 1.4s var(--ease);transform:translateZ(22px);transform-style:preserve-3d;backface-visibility:visible}
 .bk .cov img{position:absolute;inset:0;width:100%;height:100%;border-radius:2px 5px 5px 2px;backface-visibility:hidden}
-.bk .cov::after{content:"";position:absolute;inset:0;background:#0a0b1a;transform:rotateY(180deg);backface-visibility:hidden}
+.bk .cov::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#a8761f,#b98429 88%,#8f6217);border-radius:5px 2px 2px 5px;transform:rotateY(180deg);backface-visibility:hidden}.bk .cov::before{content:"";position:absolute;inset:0;z-index:1;border-radius:2px 5px 5px 2px;background:linear-gradient(90deg,#3a2a0a26 0,#3a2a0a00 1.6%,#3a2a0a1f 3.6%,#3a2a0a00 6%);backface-visibility:hidden}
 .stand{transition:transform 1.4s var(--ease)}.stand:has(.on){transform:translateX(33%) scale(.86)}
 .bk.on .cov{transform:translateZ(22px) rotateY(-152deg)}
 .bk .pg{transform:translateZ(20px);background:linear-gradient(90deg,#d9d6cc,#fbfaf6 9%);color:var(--ink);display:grid;place-content:center;padding:15%;font:400 clamp(24px,2.2vw,34px)/1.22 var(--d);text-align:center;inset:5px 6px 5px 0}
 .bk .edge{left:auto;right:0;width:42px;inset-block:6px;transform:translateX(15px) rotateY(90deg);background:repeating-linear-gradient(90deg,#fbfaf6 0 1px,#d6d3c8 1px 2px)}
-.bk .back{transform:translateZ(-22px) rotateY(180deg);background:#0a0b1a;border-radius:5px 2px 2px 5px;box-shadow:0 0 70px 24px #0a0b1a66}
+.bk .back{transform:translateZ(-22px) rotateY(180deg);background:#f1ece3;border-radius:5px 2px 2px 5px;box-shadow:0 0 70px 24px #0a0b1a66}
 .libri h2{font-size:clamp(54px,7.2vw,126px)}.libri .lead{margin:28px 0 32px;max-width:27em}
 
 footer{padding:clamp(80px,9vw,150px) var(--g) 120px;overflow:hidden}
@@ -215,7 +215,7 @@ dialog img{width:auto;max-width:100%;max-height:calc(97dvh - 170px);margin:0 aut
 </section>
 
 <section class="band libri over" id="libri">
-  <div class="stand"><button type="button" class="bk" id="bk" aria-expanded="false" aria-label="Hap ose mbyll librin “Nga sfidat, në suksese”"><span class="back"></span><span class="edge"></span><span class="pg">Nëse mendon se do të lexosh një histori të zakonshme, ky libër nuk është për ty.</span><span class="cov"><img src="img/libri-madheshtor.webp" width="900" height="1350" alt=""></span></button></div>
+  <div class="stand"><button type="button" class="bk" id="bk" aria-expanded="false" aria-label="Hap ose mbyll librin “Nga sfidat, në suksese”"><span class="back"></span><span class="edge"></span><span class="pg">Nëse mendon se do të lexosh një histori të zakonshme, ky libër nuk është për ty.</span><span class="cov"><img src="img/libri-kopertina.webp" width="1000" height="1500" alt=""></span></button></div>
   <div><h2>Nga sfidat, në suksese</h2><p class="lead">Libri im autobiografik, në përgatitje. Tregon rrugën nga shkollimi në Kaçanik deri te diploma dhe puna në teknologji.</p><button type="button" class="btn inv" id="open">Hap librin</button></div>
 </section>
 </main>
